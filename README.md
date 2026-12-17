@@ -45,7 +45,7 @@ Designed a premium dark-mode Blinkit Grocery Analytics Dashboard analyzing ₹4.
 
 ## 📁 Dataset
 - **Source:** [Kaggle - Blinkit Sales Dataset](https://www.kaggle.com/datasets/akxiit/blinkit-sales-dataset)
-- **Tables:** 8 relational CSVs (Star Schema)
+- **Tables:** 8 relational CSVs
 - **Total Rows:** 103,340 (across all tables)
 
 ## 📊 Dashboard Pages
